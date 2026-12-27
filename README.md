@@ -8,7 +8,7 @@
   </p>
 
   <p>
-    <a href="https://github.com/Sabithulla-16/Leaf-Guard/blob/main/releases/LeafGuard-AI-v1.0.0.apk">
+    <a href="https://github.com/Sabithulla-16/Leaf-Guard/releases/download/v1.0.0/LeafGuard-AI-v1.0.0.apk">
       <img src="https://img.shields.io/badge/Download-APK%20v1.0.0-123B2A?style=for-the-badge&logo=android&logoColor=white" alt="Download APK v1.0.0" />
     </a>
     <img src="https://img.shields.io/badge/Flutter-3.41+-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter" />
@@ -136,10 +136,12 @@ For full parity details across 14 reference PlantDoc images, see [`leafguard_ai/
 
 A pre-built **Android Release APK** (`v1.0.0`, `minSdk 26` / Android 8.0+) is included in this repository via **Git LFS**:
 
-- **File:** [`releases/LeafGuard-AI-v1.0.0.apk`](releases/LeafGuard-AI-v1.0.0.apk) (~137 MB)
+- **Direct Release Download:** [LeafGuard-AI-v1.0.0.apk (v1.0.0)](https://github.com/Sabithulla-16/Leaf-Guard/releases/download/v1.0.0/LeafGuard-AI-v1.0.0.apk) (~137 MB)
+- **Release Page:** [GitHub Releases](https://github.com/Sabithulla-16/Leaf-Guard/releases/tag/v1.0.0)
+- **Repository Copy (Git LFS):** [`releases/LeafGuard-AI-v1.0.0.apk`](releases/LeafGuard-AI-v1.0.0.apk)
 
 ### Install via Phone Browser
-1. Open [`releases/LeafGuard-AI-v1.0.0.apk`](releases/LeafGuard-AI-v1.0.0.apk) on your Android device and tap **Download raw file**.
+1. Download [`LeafGuard-AI-v1.0.0.apk`](https://github.com/Sabithulla-16/Leaf-Guard/releases/download/v1.0.0/LeafGuard-AI-v1.0.0.apk) from the [v1.0.0 Release](https://github.com/Sabithulla-16/Leaf-Guard/releases/tag/v1.0.0) page on your Android device.
 2. Open the downloaded APK and allow **Install unknown apps** for your browser/file manager if prompted.
 3. Launch **LeafGuard AI** — no internet connection is required after installation.
 
