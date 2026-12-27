@@ -1,0 +1,51 @@
+# Python / Virtualenv
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.gradio/
+.ipynb_checkpoints/
+
+# Excluded outputs, datasets, test images & presentation files
+outputs/
+outputs_effnet/
+present/
+figures/
+docs/
+images.jpg
+test.py
+*.pptx
+*.docx
+*.csv
+*.zip
+*.tar.gz
+
+# Flutter / Dart build & IDE artifacts
+leafguard_ai/.dart_tool/
+leafguard_ai/build/
+leafguard_ai/.idea/
+leafguard_ai/*.iml
+leafguard_ai/.flutter-plugins-dependencies
+leafguard_ai/coverage/
+leafguard_ai/TASKS.md
+leafguard_ai/WORK_LOG.md
+leafguard_ai/design/
+leafguard_ai/source_materials/
+
+# Android / Gradle / Signing secrets
+**/.gradle/
+**/local.properties
+**/*.keystore
+**/*.jks
+**/key.properties
+**/.cxx/
+**/GeneratedPluginRegistrant.java
+**/captures/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+*.swp

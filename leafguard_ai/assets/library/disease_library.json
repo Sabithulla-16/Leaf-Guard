@@ -1,0 +1,124 @@
+{
+  "conditions": [
+    {
+      "id": "Tomato___healthy",
+      "name": "Healthy",
+      "scientific_name": "Solanum lycopersicum (Healthy Foliage)",
+      "color_hex": "#269B62",
+      "image_asset": "assets/images/sample_healthy.jpg",
+      "summary": "Healthy tomato foliage shows uniform, vibrant green coloration without necrotic spots, water-soaked lesions, or mold growth.",
+      "symptoms": [
+        "Uniform medium-to-deep green leaf color across upper and lower surfaces",
+        "Smooth, firm leaf margins without curling, yellowing halos, or dry lesions",
+        "No powdery, velvety, or fuzzy fungal growth on leaf undersides"
+      ],
+      "causes_and_conditions": [
+        "Balanced watering, well-drained soil, and adequate sunlight",
+        "Good air circulation around stems and lower foliage"
+      ],
+      "prevention": [
+        "Water at the base of the plant in the morning so foliage stays dry",
+        "Space plants properly and prune lower suckers for airflow",
+        "Inspect leaves weekly for early signs of stress or spotting"
+      ],
+      "management": [
+        "No disease treatment needed — continue regular monitoring",
+        "Maintain consistent soil moisture and mulch to prevent soil splash"
+      ],
+      "when_to_seek_help": "If new yellowing, wilting, or spots appear after heavy rain or humidity, re-scan affected leaves or consult a local agricultural extension officer."
+    },
+    {
+      "id": "Tomato___Early_blight",
+      "name": "Early Blight",
+      "scientific_name": "Alternaria solani",
+      "color_hex": "#E5A23C",
+      "image_asset": "assets/images/early_blight.png",
+      "summary": "Early blight is a common fungal disease caused by Alternaria solani, typically starting on older, lower leaves and progressing upward.",
+      "symptoms": [
+        "Dark brown to black circular lesions with distinct concentric rings (target-like pattern)",
+        "Yellowing (chlorotic) halo surrounding dark spots",
+        "Usually appears on older, lower leaves first before moving up the plant",
+        "Severe infection can cause leaves to yellow, dry out, and drop prematurely"
+      ],
+      "causes_and_conditions": [
+        "Warm temperatures (24–29°C) combined with high humidity, dew, or frequent rain",
+        "Spores overwinter in infected plant debris and splash onto lower leaves during watering"
+      ],
+      "prevention": [
+        "Rotate tomatoes away from nightshade crops (potato, pepper, eggplant) for 2–3 years",
+        "Apply organic mulch around the base to reduce soil splash",
+        "Avoid overhead irrigation; water at the root zone in the morning",
+        "Remove and destroy infected plant debris at the end of the season"
+      ],
+      "management": [
+        "Prune and dispose of heavily infected lower leaves (do not compost)",
+        "Improve airflow by staking or caging plants and spacing adequately",
+        "If needed, consult a local agricultural extension officer and follow local guidance and product labels for approved fungicides"
+      ],
+      "when_to_seek_help": "Consult a local agricultural extension officer if lesions spread rapidly to stems or fruit, or before applying any crop protection product."
+    },
+    {
+      "id": "Tomato___Late_blight",
+      "name": "Late Blight",
+      "scientific_name": "Phytophthora infestans",
+      "color_hex": "#D96858",
+      "image_asset": "assets/images/late_blight.png",
+      "summary": "Late blight is a fast-spreading oomycete disease caused by Phytophthora infestans that can quickly devastate tomato foliage and fruit in cool, wet weather.",
+      "symptoms": [
+        "Water-soaked, pale green to dark brown irregular patches on leaves and stems",
+        "White, fuzzy or downy growth on leaf undersides during humid or wet conditions",
+        "Lesions expand rapidly and turn dark brown-black as tissue collapses",
+        "Can affect stems and green or ripe fruit with firm, dark, greasy-looking blotches"
+      ],
+      "causes_and_conditions": [
+        "Cool, wet weather (15–22°C) with prolonged leaf wetness, fog, or rain",
+        "Windborne spores can travel long distances from nearby infected tomato or potato plants"
+      ],
+      "prevention": [
+        "Use certified disease-free transplants and resistant tomato varieties where available",
+        "Ensure wide plant spacing and prune for rapid drying after rain or dew",
+        "Avoid overhead watering and inspect fields frequently during cool, damp periods"
+      ],
+      "management": [
+        "Act promptly: remove and bag severely infected leaves or plants to limit spore spread",
+        "Avoid working in wet foliage to prevent spreading spores between plants",
+        "Follow local agricultural extension guidance and product labels for appropriate protectant measures"
+      ],
+      "when_to_seek_help": "Seek immediate advice from a local agricultural extension officer when water-soaked lesions and white underside growth appear, as late blight can spread rapidly across neighboring plants."
+    },
+    {
+      "id": "Tomato___Leaf_Mold",
+      "name": "Leaf Mold",
+      "scientific_name": "Passalora fulva (formerly Fulvia fulva)",
+      "color_hex": "#9270BD",
+      "image_asset": "assets/images/mold.png",
+      "summary": "Leaf mold is a fungal disease caused by Passalora fulva that thrives in high-humidity, poorly ventilated environments such as greenhouses and dense canopies.",
+      "symptoms": [
+        "Pale greenish-yellow patches on the upper leaf surface with indistinct margins",
+        "Olive-green to greyish-purple velvety mold growth directly underneath those patches",
+        "Affected leaves curl, wither, and drop prematurely from lower to upper canopy"
+      ],
+      "causes_and_conditions": [
+        "Relative humidity above 85% and stagnant air, especially in greenhouses or high tunnels",
+        "Mild to warm temperatures (20–25°C) with poor ventilation"
+      ],
+      "prevention": [
+        "Increase ventilation and airflow in greenhouses or dense plantings",
+        "Water early in the day at soil level to keep humidity lower overnight",
+        "Sanitize stakes, trellises, and greenhouse surfaces between seasons",
+        "Select leaf-mold-resistant cultivars when growing under cover"
+      ],
+      "management": [
+        "Remove infected lower leaves carefully and dispose of them away from the growing area",
+        "Reduce canopy density by pruning excess foliage and improving air movement",
+        "Follow local guidance and product labels if targeted control products are recommended"
+      ],
+      "when_to_seek_help": "Consult a local agricultural extension officer if mold spreads across upper leaves despite improved ventilation."
+    }
+  ],
+  "did_you_know": [
+    "Watering tomato plants at soil level early in the morning allows leaves to dry quickly in sunlight, significantly reducing fungal spore germination.",
+    "Early Blight (Alternaria solani) typically starts on older lower leaves with concentric 'target' rings, whereas Late Blight (Phytophthora infestans) causes irregular water-soaked patches that spread rapidly in cool, wet weather.",
+    "LeafGuard AI runs 100% offline on your device using EfficientNetB0 with 6-view test-time augmentation and Grad-CAM-guided HSV color analysis."
+  ]
+}
